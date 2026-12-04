@@ -10,7 +10,7 @@
 draft = true
 
 title = "AI for opportunistic cardiac MRI"
-weight = 50
+weight = 60
 
 # publications = [
 #   "Author, A. (2026). Title. *Journal*.",
