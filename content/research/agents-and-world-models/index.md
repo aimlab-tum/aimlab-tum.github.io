@@ -13,12 +13,10 @@ publications = [
   "Zhang, Y., Hager, P., Liu, C., Shit, S., Chen, C., Rueckert, D., & Pan, J. (2025). [Towards Cardiac MRI Foundation Models: Comprehensive Visual-Tabular Representations for Whole-Heart Assessment and Beyond](https://arxiv.org/abs/2504.13037). *Medical Image Analysis, 106*, 103756.",
 ]
 
-# iStock 2229247291 (doctor with a laptop reviewing patient data with AI).
-# Until the licensed file is at assets/images/agents.jpg, the figure below
-# stands in on the tile.
+# iStock 2229247291: a doctor at a laptop with AI-agent overlays.
 [card]
   image = "images/agents.jpg"
-  alt = "A doctor at a laptop reviewing patient health data with AI"
+  alt = "A doctor at a laptop with AI agent and medical record overlays"
 
 [[leads]]
   name = "Jiazhen Pan"
