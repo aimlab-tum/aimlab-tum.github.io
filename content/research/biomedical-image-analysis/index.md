@@ -23,10 +23,6 @@ publications = [
 
 # The people of this area, named on its tile and on /research/ (leads first).
 [[researchers]]
-  name = "Jiazhen Pan"
-  url = "/author/jiazhen-pan/"
-
-[[researchers]]
   name = "Julian Suk"
   url = "/author/julian-suk/"
 
